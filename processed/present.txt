@@ -1,0 +1,10 @@
+RollNo,Name,Present/Absent
+1,Ravi,Present
+3,Anitha,Present
+4,Varun,Present
+6,Rahul,Present
+7,Praneet,Present
+9,Raju,Present
+10,Rahul,Present
+11,Teja,Present
+13,Vamsi,Present
